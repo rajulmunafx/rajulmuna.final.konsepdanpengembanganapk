@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "528003701288",
+    "project_id": "projectpertama-f08a8",
+    "storage_bucket": "projectpertama-f08a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528003701288:android:db66ac3fae5ad271d9331d",
+        "android_client_info": {
+          "package_name": "com.ProjectPertama"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "528003701288-o8a6eukacfbgmb9oakdattfc52j47od6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg4eIQ2MZbsB4JrAYmhkcgGPkCvP88roI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "528003701288-o8a6eukacfbgmb9oakdattfc52j47od6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
